@@ -1,7 +1,7 @@
 // PROYECTO INTEGRADOR - MÓDULO 2: MOTOR DE DATOS Y DECISIONES DE TURNOS
 // Emprendimiento: PolePosition - KartingRev
 
-
+const dniCliente = 112333333;
 // 1. DICCIONARIO DE DATOS Y CONFIGURACIÓN INICIAL
 const NOMBRE_NEGOCIO = "PolePosition - KartingRev";
 const IVA_PORCENTAJE = 0.21;
