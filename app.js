@@ -1,7 +1,7 @@
 // PROYECTO INTEGRADOR - MÓDULO 2: MOTOR DE DATOS Y DECISIONES DE TURNOS
 // Emprendimiento: PolePosition - KartingRev
 
-const dniCliente = Dni_Cliente;
+
 // 1. DICCIONARIO DE DATOS Y CONFIGURACIÓN INICIAL
 const NOMBRE_NEGOCIO = "PolePosition - KartingRev";
 const IVA_PORCENTAJE = 0.21;
@@ -52,12 +52,10 @@ if (reservaAutorizada === true) {
     // Validación de modalidad válida y facturación
     if (duracionMinutos > 0) {
         let reservaConfirmada = true;
-        kartsDisponibles -= cantidadPilotos; // Actualizamos los karts disponibles del horario
-
-        // Cálculos matemáticos
+      // Actualizamos los karts disponibles del horario
         const montoIVA = precioBase * IVA_PORCENTAJE;
         const precioFinalTotal = precioBase + montoIVA;
-
+        kartsDisponibles -= cantidadPilotos;
         // Muestra de resultados procesados con Template Literals
         console.log(`\n----------------------------------------------------`);
         console.log(`¡RESERVA CONFIRMADA! - RESUMEN DE TANDA:`);
