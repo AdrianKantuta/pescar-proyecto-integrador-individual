@@ -211,3 +211,5 @@ let servicioSeleccionado = "3";
 ```
 
 La idea es experimentar con diferentes valores y observar cómo las reglas modifican el resultado del programa.
+## Módulo 4: Auditoría Técnica del Motor Lógico 
+La estructura condicional evalúa en primer lugar si el stock de karts disponibles en pista cubre la cantidad de pilotos solicitada antes de autorizar el proceso de reserva. Luego, valida que la opción elegida sea una modalidad comercial habilitada, calcula el valor impositivo del IVA y descuenta las unidades utilizadas del inventario total. De este modo, la lógica previene la sobreventa de tandas en el kartódromo y garantiza que el monto total facturado coincida exactamente con los precios vigentes.
